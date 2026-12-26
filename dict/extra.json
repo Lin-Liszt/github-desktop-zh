@@ -1,0 +1,4 @@
+﻿{
+  "note": "本机补充词条：{ \"英文原文\": \"中文\" }。加完运行 node tools/build-dict.cjs 重新生成 zh-CN.json，再执行一次「开启中文」刷新。",
+  "entries": {}
+}

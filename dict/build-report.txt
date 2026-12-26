@@ -1,0 +1,10 @@
+目标版本: app-3.5.4
+候选词条: 1727
+过滤(含引号/换行/非文本): 30
+可替换词条: 1324（其中补充 0 条）
+因疑似逻辑上下文跳过: 2
+本包内未出现: 371
+
+== 跳过的词条 ==
+  "Other" => "其他"  [renderer.js: … (${t.actionsWorkflow.event})`),"Other"===e&&"GitHub Code Scanning"===t]
+  "Rebase" => "变基"  [renderer.js: …(unknown)"}function nC(e){return"Rebase"===e||"Cherry-pick"===e||"Squash]
